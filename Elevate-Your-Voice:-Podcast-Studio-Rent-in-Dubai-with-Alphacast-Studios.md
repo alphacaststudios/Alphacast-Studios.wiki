@@ -3,6 +3,8 @@
 Looking to produce high-quality podcast content in a professional environment? Alphacast Studios offer premium [podcast studio rent in Dubai](https://alphacast.ae/) tailored for creators, influencers, entrepreneurs, and brands.
 Our state-of-the-art studios are acoustically treated and equipped with the latest microphones, mixers, and recording gear. Whether you're launching a new series or recording guest interviews, our podcast recording services provide everything you need for a seamless experience.
 
+![Podcast Studio Rent Dubai](https://lh3.googleusercontent.com/TN3_k8f-x9NV-gkSytFEitPt480m3pO7XsVGZw7nOUTTXSk-4C5Zcy1uHA32g_XDzWYpjTGVvkqZgIJz=s265-w265-h265)
+
 ## Why Choose Alphacast Studios?
 
 At Alphacast Studios, we don’t just rent you a room—we provide a full-service solution. From sound engineering and post-production to remote guest integration, our expert team ensures your content is studio-quality every time. Our flexible packages cater to solo podcasters and larger production teams alike.
@@ -11,4 +13,3 @@ At Alphacast Studios, we don’t just rent you a room—we provide a full-servic
 Ready to bring your podcast vision to life? [Book a studio session](https://alphacast.ae/collections/all) with Alphacast Studios in just a few clicks. Our easy online booking system allows you to choose your date, time, and service level—all with transparent pricing.
 Whether you’re creating a one-off episode or a full season, Alphacast Studios is your go-to destination for podcast recording services in Dubai.
 
-![Podcast Studio Rent Dubai](https://lh3.googleusercontent.com/TN3_k8f-x9NV-gkSytFEitPt480m3pO7XsVGZw7nOUTTXSk-4C5Zcy1uHA32g_XDzWYpjTGVvkqZgIJz=s265-w265-h265)
