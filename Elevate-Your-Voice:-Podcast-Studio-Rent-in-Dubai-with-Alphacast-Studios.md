@@ -10,4 +10,5 @@ At Alphacast Studios, we don’t just rent you a room—we provide a full-servic
 ### Book a Studio Session Today
 Ready to bring your podcast vision to life? [Book a studio session](https://alphacast.ae/collections/all) with Alphacast Studios in just a few clicks. Our easy online booking system allows you to choose your date, time, and service level—all with transparent pricing.
 Whether you’re creating a one-off episode or a full season, Alphacast Studios is your go-to destination for podcast recording services in Dubai.
-![Podcast Studio Rent Dubai](https://alphacast.ae/cdn/shop/files/DSC00070.jpg?v=1732282109)
+
+![Podcast Studio Rent Dubai](https://www.canva.com/design/DAGnT3XAx6g/1SMM1ItgtCdO8GLnXn5wpg/view?utm_content=DAGnT3XAx6g&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he7233867cc)
